@@ -5,23 +5,23 @@ const services = [
   {
     icon: Scale,
     title: 'Criminal Litigation',
-    description: 'Comprehensive criminal defense including Bails, Trials, and Quashing proceedings',
+    description: 'Criminal defense including Bails, Trials, and Quashing proceedings',
     featured: true
   },
   {
     icon: FileText,
     title: 'Investigation & Compliance',
-    description: 'Expert guidance through investigative procedures and regulatory compliance'
+    description: 'Guidance through investigative procedures and regulatory compliance'
   },
   {
     icon: Gavel,
     title: 'Civil Litigation',
-    description: 'Full-spectrum civil litigation services with strategic representation'
+    description: 'Civil litigation services with representation across relevant forums'
   },
   {
     icon: Home,
     title: 'Property Matters',
-    description: 'Complete property law solutions including disputes and transactions'
+    description: 'Property law matters including disputes and transactions'
   },
   {
     icon: FileText,
@@ -47,7 +47,7 @@ const services = [
   {
     icon: Home,
     title: 'Real Estate',
-    description: 'Comprehensive real estate law services and advisory'
+    description: 'Real estate law services and advisory'
   },
   {
     icon: Film,
@@ -67,13 +67,13 @@ const services = [
   {
     icon: Briefcase,
     title: 'International Arbitration',
-    description: 'Expert international arbitration and cross-border dispute resolution',
+    description: 'International arbitration and cross-border dispute resolution',
     highlighted: true
   },
   {
     icon: Globe,
     title: 'Immigration',
-    description: 'Immigration law and visa matters with international expertise',
+    description: 'Immigration law and visa matters, including international matters',
     highlighted: true
   },
   {
@@ -91,7 +91,7 @@ const services = [
   {
     icon: BookOpen,
     title: 'NGO & Nonprofit',
-    description: 'Comprehensive legal services for non-governmental and nonprofit organizations',
+    description: 'Legal services for non-governmental and nonprofit organizations',
     highlighted: true
   },
   {
@@ -103,13 +103,13 @@ const services = [
   {
     icon: Briefcase,
     title: 'Bankruptcy & Insolvency',
-    description: 'Comprehensive bankruptcy and insolvency proceedings representation',
+    description: 'Bankruptcy and insolvency proceedings representation',
     highlighted: true
   },
   {
     icon: Shield,
     title: 'Human Rights',
-    description: 'Dedicated advocacy for human rights protection and constitutional safeguards',
+    description: 'Advocacy for human rights protection and constitutional safeguards',
     highlighted: true
   }
 ];
@@ -142,7 +142,7 @@ export default function Services() {
             Practice Areas
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mt-6">
-            Providing comprehensive legal services across India with expertise spanning multiple domains
+            Legal services across India spanning the practice areas below
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

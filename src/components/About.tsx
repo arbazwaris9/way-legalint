@@ -34,10 +34,10 @@ export default function About() {
                     <p className="text-gray-600">Founder</p>
                   </div>
                   <p className="text-gray-600 leading-relaxed">
-                    Justice Pathan served with honour as a Judge and devoted over 40+ years to the legal profession. With extensive Supreme Court experience, he acted as counsel to private institutions and central government bodies, earning widespread respect for his depth of legal knowledge and judicial wisdom.
+                    Justice Pathan served as a Judge over a career spanning more than 40 years in the legal profession. He appeared before the Supreme Court and acted as counsel to private institutions and central government bodies.
                   </p>
                   <p className="text-gray-600 leading-relaxed mt-4">
-                    Remembered for delivering landmark and widely cited judgments, his commitment to justice, fairness, and ethical advocacy laid the cornerstone of the firm. His principles, integrity, and vision continue to guide the practice and philosophy of the firm to this day.
+                    He founded the firm, and its practice continues to be guided by the principles he established.
                   </p>
                 </div>
               </div>
@@ -56,10 +56,10 @@ export default function About() {
                     <p className="text-gray-600 text-sm">Senior Advocate, National Spokesperson and ex-Member of the Maharashtra Legislative Assembly</p>
                   </div>
                   <p className="text-gray-600 leading-relaxed">
-                    Advocate Waris Yusuf Pathan is a senior legal professional with over 30 years of Supreme Court experience and extensive practice across India's higher courts. He has served as a Member of the Maharashtra Legislative Assembly and is a recognised National Spokesperson, known for his articulate engagement on legal, constitutional, and public policy issues.
+                    Advocate Waris Yusuf Pathan is a senior legal professional with over 30 years of practice before the Supreme Court and India's higher courts. He has served as a Member of the Maharashtra Legislative Assembly and is a National Spokesperson, engaging on legal, constitutional, and public policy issues.
                   </p>
                   <p className="text-gray-600 leading-relaxed mt-4">
-                    With extensive experience in high-profile and celebrity matters, he has earned both courtroom respect and national media recognition. Continuing the legacy of public service and legal excellence, he combines seasoned advocacy with a strong commitment to representing clients with discretion, diligence, and integrity.
+                    He has appeared in a range of matters, including some involving high-profile individuals, and continues to represent clients in the firm's practice areas.
                   </p>
                 </div>
               </div>
@@ -78,13 +78,13 @@ export default function About() {
                     <p className="text-gray-600">Advocate</p>
                   </div>
                   <p className="text-gray-600 leading-relaxed">
-                    Advocate Arbaz Waris Pathan is a third-generation lawyer with over 8 years of practical Supreme Court and High Court litigation experience, known for his focused approach and consistently strong outcomes in court. He represents a modern generation of advocacy while remaining deeply rooted in the firm's legacy values.
+                    Advocate Arbaz Waris Pathan is a third-generation lawyer with over 8 years of practice before the Supreme Court and High Courts. He represents the firm's newer generation of advocacy while continuing its established practice areas.
                   </p>
                   <p className="text-gray-600 leading-relaxed mt-4">
-                    With the expansion of the firm into Dubai, United Arab Emirates, he also leads and oversees international legal operations, providing comprehensive legal services across civil, criminal, corporate, commercial, arbitration, real estate, and cross-border matters. The Dubai branch strengthens the firm's global presence, offering clients strategic legal representation and consultancy across jurisdictions.
+                    Following the firm's expansion into Dubai, United Arab Emirates, he oversees its international legal operations, covering civil, criminal, corporate, commercial, arbitration, real estate, and cross-border matters. The Dubai office extends the firm's practice into additional jurisdictions.
                   </p>
                   <p className="text-gray-600 leading-relaxed mt-4">
-                    In addition to his legal practice, he is actively involved in philanthropic initiatives and is a national-level animal rights activist, providing free legal assistance in matters related to animal welfare and protection laws. His work in socially significant cases has also drawn notable media attention, reflecting a balanced commitment to both professional excellence and social responsibility.
+                    He is also involved in philanthropic initiatives, including as an animal rights activist, providing free legal assistance in matters related to animal welfare and protection laws.
                   </p>
                 </div>
               </div>

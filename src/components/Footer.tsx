@@ -8,7 +8,7 @@ export default function Footer() {
           <Scale className="w-12 h-12 text-[#d4af37] animate-shimmer" strokeWidth={1.5} />
           <div>
             <h3 className="text-2xl font-heading tracking-wider mb-2">W.A.Y LEGAL</h3>
-            <p className="text-gray-400 text-sm">Three Generations of Legal Excellence</p>
+            <p className="text-gray-400 text-sm">A Third-Generation Law Practice</p>
           </div>
           <div className="h-px w-64 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent"></div>
           <div className="text-gray-400 text-sm">
