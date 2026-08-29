@@ -40,6 +40,24 @@ const services = [
     highlighted: true
   },
   {
+    icon: FileSignature,
+    title: 'Contracts',
+    description: 'Drafting, review, and negotiation of commercial and personal contracts to safeguard your interests',
+    highlighted: true
+  },
+  {
+    icon: Handshake,
+    title: 'Retainerships',
+    description: 'Ongoing, retainer-based legal advisory for businesses and individuals seeking continuous counsel',
+    highlighted: true
+  },
+  {
+    icon: Building2,
+    title: 'Corporate Litigation',
+    description: 'Representation in corporate disputes, shareholder matters, and commercial litigation before courts and tribunals',
+    highlighted: true
+  },
+  {
     icon: Building,
     title: 'Tribunal Matters',
     description: 'Central and State Tribunal representation across all forums'
@@ -110,24 +128,6 @@ const services = [
     icon: Shield,
     title: 'Human Rights',
     description: 'Dedicated advocacy for human rights protection and constitutional safeguards',
-    highlighted: true
-  },
-  {
-    icon: FileSignature,
-    title: 'Contracts',
-    description: 'Drafting, review, and negotiation of commercial and personal contracts to safeguard your interests',
-    highlighted: true
-  },
-  {
-    icon: Handshake,
-    title: 'Retainerships',
-    description: 'Ongoing, retainer-based legal advisory for businesses and individuals seeking continuous counsel',
-    highlighted: true
-  },
-  {
-    icon: Building2,
-    title: 'Corporate Litigation',
-    description: 'Representation in corporate disputes, shareholder matters, and commercial litigation before courts and tribunals',
     highlighted: true
   }
 ];
