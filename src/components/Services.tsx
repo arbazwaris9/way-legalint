@@ -1,4 +1,4 @@
-import { Scale, FileText, Home, Users, Globe, Building, Film, Copyright, Gavel, Briefcase, Shield, Truck, BookOpen } from 'lucide-react';
+import { Scale, FileText, Home, Users, Globe, Building, Film, Copyright, Gavel, Briefcase, Shield, Truck, BookOpen, FileSignature, Handshake, Building2 } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const services = [
@@ -37,6 +37,24 @@ const services = [
     icon: Globe,
     title: 'International Litigation',
     description: 'Cross-border legal disputes and international representation',
+    highlighted: true
+  },
+  {
+    icon: FileSignature,
+    title: 'Contracts',
+    description: 'Drafting, review, and negotiation of commercial and personal contracts to safeguard your interests',
+    highlighted: true
+  },
+  {
+    icon: Handshake,
+    title: 'Retainerships',
+    description: 'Ongoing, retainer-based legal advisory for businesses and individuals seeking continuous counsel',
+    highlighted: true
+  },
+  {
+    icon: Building2,
+    title: 'Corporate Litigation',
+    description: 'Representation in corporate disputes, shareholder matters, and commercial litigation before courts and tribunals',
     highlighted: true
   },
   {

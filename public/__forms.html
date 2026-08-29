@@ -1,0 +1,25 @@
+<!-- This file exists only so Netlify's build bot can detect the "contact" form at build time.
+     The real form is rendered client-side by src/components/Contact.tsx. -->
+<html>
+  <body>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" />
+      <input name="phone" />
+      <select name="matter">
+        <option>Criminal Litigation</option>
+        <option>Constitutional Law</option>
+        <option>Animal Law</option>
+        <option>Civil Dispute</option>
+        <option>Corporate Advisory</option>
+        <option>Corporate Litigation</option>
+        <option>Contracts</option>
+        <option>Retainerships</option>
+        <option>Other</option>
+      </select>
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>
