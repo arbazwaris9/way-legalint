@@ -19,7 +19,7 @@ export default function Hero() {
             Three Generations of Legal Service
           </p>
           <p className="text-lg text-gray-400 max-w-2xl animate-fade-in-up animate-delay-500 opacity-0">
-            Leading expertise in Criminal Litigation with 7+ years of dedicated service and exceptional results
+            Decades of Legal Service Nationally and Internationally
           </p>
         </div>
       </div>
