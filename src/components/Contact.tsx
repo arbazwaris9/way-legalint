@@ -94,9 +94,9 @@ export default function Contact() {
                   <h3 className="text-lg font-heading text-[#1a2332] mb-2">Phone Numbers</h3>
                   <p className="text-gray-600 leading-relaxed">
                     <a href="tel:02222644576" className="block hover:text-[#d4af37] transition-colors">022-22644576</a>
+                    <a href="tel:+919769570096" className="block hover:text-[#d4af37] transition-colors">+91 9769570096</a>
                     <a href="tel:+919833499354" className="block hover:text-[#d4af37] transition-colors">+91 9833499354</a>
                     <a href="tel:+919021749766" className="block hover:text-[#d4af37] transition-colors">+91 9021749766</a>
-                    <a href="tel:+919769570096" className="block hover:text-[#d4af37] transition-colors">+91 9769570096</a>
                   </p>
                 </div>
               </div>

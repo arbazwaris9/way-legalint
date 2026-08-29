@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="text-gray-400 text-sm">
             <p>3rd Floor, Yashwant Chambers, Kalaghoda, Fort, Mumbai - 400001</p>
             <p className="mt-2">701, Damac Business Tower, Marasi Drive, Business Bay, Dubai, UAE</p>
-            <p className="mt-2">022-22644576 | +91 9833499354 | +91 9021749766 | +91 9769570096</p>
+            <p className="mt-2">022-22644576 | +91 9769570096 | +91 9833499354 | +91 9021749766</p>
             <p className="mt-2">WhatsApp: +91 9930355177</p>
           </div>
           <div className="text-gray-500 text-xs mt-8">
