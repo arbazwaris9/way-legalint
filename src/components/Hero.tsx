@@ -16,7 +16,7 @@ export default function Hero() {
           </h1>
           <div className="h-px w-48 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent animate-fade-in animate-delay-300 opacity-0"></div>
           <p className="text-xl md:text-2xl font-light text-gray-300 max-w-3xl leading-relaxed animate-fade-in-up animate-delay-400 opacity-0">
-            Three Generations of Legal Excellence
+            Three Generations of Legal Service
           </p>
           <p className="text-lg text-gray-400 max-w-2xl animate-fade-in-up animate-delay-500 opacity-0">
             Leading expertise in Criminal Litigation with 7+ years of dedicated service and exceptional results
